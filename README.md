@@ -74,6 +74,10 @@ npm run typecheck && npm run lint && npm run format:check
 - Validated against Juice Shop v20.2.0 (pinned in CI and compose). Newer versions may need locator updates.
 - Pull requests from forks don't receive repository secrets, so the service container pull is unauthenticated there and can fail with a rate-limit error.
 
+## How this was built
+
+I built this project with AI coding assistants (Claude Code). I designed the test strategy, reviewed every change before it was merged, and can explain what each test checks and why it is there.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
