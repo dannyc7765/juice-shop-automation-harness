@@ -76,7 +76,7 @@ npm run typecheck && npm run lint && npm run format:check
 
 ## How this was built
 
-I built this project with AI coding assistants (Claude Code). I designed the test strategy, reviewed every change before it was merged, and can explain what each test checks and why it is there.
+I built this project with AI coding assistants (Claude Code). I designed the test strategy, reviewed the code, and can explain what each test checks and why it is there.
 
 ## License
 
