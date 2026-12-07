@@ -1,4 +1,4 @@
-name: E2E Regression & Telemetry
+name: E2E tests
 
 on:
   push:
