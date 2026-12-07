@@ -1,6 +1,6 @@
 # OWASP Juice Shop Test Automation Harness
 
-[![E2E Regression & Telemetry](https://github.com/dannyc7765/juice-shop-automation-harness/actions/workflows/e2e.yml/badge.svg?branch=main)](https://github.com/dannyc7765/juice-shop-automation-harness/actions/workflows/e2e.yml)
+[![E2E tests](https://github.com/dannyc7765/juice-shop-automation-harness/actions/workflows/e2e.yml/badge.svg?branch=main)](https://github.com/dannyc7765/juice-shop-automation-harness/actions/workflows/e2e.yml)
 [![Allure Report](https://img.shields.io/badge/Allure_Report-View_Live-brightgreen)](https://dannyc7765.github.io/juice-shop-automation-harness/)
 
 Playwright + TypeScript UI and API tests for [OWASP Juice Shop](https://github.com/juice-shop/juice-shop), run in GitHub Actions with sharding, Allure reporting and a flaky-test report.
